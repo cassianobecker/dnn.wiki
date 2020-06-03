@@ -6,7 +6,7 @@
     - This subdirectory can be persisted across Docker containers.
 4. `cd ~/Developer/mitk`
 5. `docker build .`
-    - The last line will say `Successfully built SOMENUMBERS`. This is the ID of the image.
+    - The last line will say `Successfully built ID`. `ID` is the ID of the image.
 6. `docker run -p 6080:80 -v /project_dir/dnn:/dnn -e USER=dnn -e PASSWORD=odf IMAGE_ID`
     - Replace
         - `/project_dir/dnn` with project directory from Step 2
