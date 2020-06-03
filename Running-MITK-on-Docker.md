@@ -25,4 +25,8 @@
     - `cd MitkDiffusion`
     - `./MitkDiffusion.sh`
 
+# Resources
+1. Dockerfile references [link](https://docs.docker.com/engine/reference/builder)
+2. Running, starting, stopping docker containers [link](https://stackoverflow.com/a/41806119)
+3. Ubuntu image with VNC [link](https://github.com/fcwu/docker-ubuntu-vnc-desktop)
 
