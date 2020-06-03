@@ -24,6 +24,7 @@
         - password for `sudo` is `odf`
     - `cd MitkDiffusion`
     - `./MitkDiffusion.sh`
+9. Save files to `/dnn` in the container to access in `/project_dir/dnn` in the host.
 
 # Resources
 1. Dockerfile references [link](https://docs.docker.com/engine/reference/builder)
