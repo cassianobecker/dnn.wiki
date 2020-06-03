@@ -24,7 +24,17 @@
         - password for `sudo` is `odf`
     - `cd MitkDiffusion`
     - `./MitkDiffusion.sh`
-9. Save files to `/dnn` in the container to access in `/project_dir/dnn` in the host.
+
+# Using containers
+1. To view containers, `docker ps -a`.
+2. To start a container, `docker start container_name`.
+    - See `container_name` in Step 1.
+    - To attach process to terminal, use option `-a`.
+3. To stop a container, `docker stop container_name`.
+    - If process attached, just `ctrl-C`.
+4. Save files to `/dnn` in the container to access in `/project_dir/dnn` in the host.
+5. To create a new container, run Step 6 in **Getting started**.
+    - When you use `-v /project_dir/dnn:/dnn`, there is no need to reinstall MITK.
 
 # Resources
 1. Dockerfile references [link](https://docs.docker.com/engine/reference/builder)
