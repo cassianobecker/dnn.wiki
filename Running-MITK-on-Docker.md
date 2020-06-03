@@ -6,11 +6,11 @@
     - This subdirectory can be persisted across Docker containers.
 4. `cd ~/Developer/mitk`
 5. `docker build .`
-6. `docker images`
-7. `docker run -p 6080:80 -v /project_dir/dnn:/dnn -e USER=dnn -e PASSWORD=odf IMAGE_ID`
+    - The last line will say `Successfully built SOMENUMBERS`. This is the ID of the image.
+6. `docker run -p 6080:80 -v /project_dir/dnn:/dnn -e USER=dnn -e PASSWORD=odf IMAGE_ID`
     - Replace
         - `/project_dir/dnn` with project directory from Step 2
-        - `IMAGE_ID` with `IMAGE ID` of the most recent image from Step 6.
+        - `IMAGE_ID` with `IMAGE ID` of the most recent image from Step 5.
     - Explanation of options (just fyi)
         - `-p 6080:80` forwards port `80` of the container to `6080` of the host (i.e., your computer)
         - `-v /dir_host:/dir_container` mounts `/dir_host` in your computer to `/dir_container` in the container. You can use `-v myvol:/dir_container` to use a named volume managed by Docker.
