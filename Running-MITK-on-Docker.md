@@ -1,4 +1,4 @@
-# Steps
+# Getting started
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop).
 2. Download `Dockerfile` to a project directory (e.g., `~/Developer/mitk`).
