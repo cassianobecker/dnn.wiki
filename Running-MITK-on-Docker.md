@@ -15,7 +15,7 @@
         - `-p 6080:80` forwards port `80` of the container to `6080` of the host (i.e., your computer)
         - `-v /dir_host:/dir_container` mounts `/dir_host` in your computer to `/dir_container` in the container. You can use `-v myvol:/dir_container` to use a named volume managed by Docker.
         - `-e USER... -e PASSWORD` you need a non-root user to use MITK
-7. In a browser, go to `http://127.0.0.1:6080`. You should see an Ubuntu desktop.
+7. In a browser, go to [`http://127.0.0.1:6080`](http://127.0.0.1:6080). You should see an Ubuntu desktop.
 8. In the terminal (at Home > System Tools > LXTerminal),
     - `cd /dnn`
     - `chmod +x ./MITK-Diffusion_ubuntu-18.04_Python.run`
