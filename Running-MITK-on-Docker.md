@@ -1,7 +1,7 @@
 # Getting started
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop).
-2. Download `Dockerfile` to a project directory (e.g., `~/Developer/mitk`).
+2. Download [`Dockerfile`](https://github.com/cassianobecker/dnn/blob/master/dataset/mitk/Dockerfile) to a project directory (e.g., `~/Developer/mitk`).
 3. Download [`Ubuntu 18.04 executable (with Python support)`](https://github.com/MIC-DKFZ/MITK-Diffusion) to a subdirectory (e.g., `~/Developer/mitk/dnn`).
     - This subdirectory can be persisted across Docker containers.
 4. `cd ~/Developer/mitk`
